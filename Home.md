@@ -10,7 +10,7 @@ This wiki will serve as a space for documentation on the continuing development 
 * Stakeholder Meeting Documentation
 
 # Building a CS educator community
-In order to make great computer science education the norm in New York City, a community of school and classroom leaders to sustain and scale the current initiative. (link this to cs4all about)
+In order to make great computer science education the norm in New York City, a community of school and classroom leaders to sustain and scale the [current initiative](http://cs4all.nyc).
 
 ## How to Participate
 For Everyone
