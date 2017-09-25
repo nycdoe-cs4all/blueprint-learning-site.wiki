@@ -27,36 +27,32 @@ For Developers
 - Design/Front-end
 
 ## Milestones
-[ ] Create structure for community interactions/engagement
-- [x] Hold stakeholders meetings to engage community in our mission
-- [x] Build a place for CS educators
-- [x] Build a discussion around #ethicalCS
-- [ ] Create README.md for developers 
-- [ ] Create CONTRIBUTING.md for developers
-- [ ] Create Wiki for entire community
-- [ ] Community Rules/Guidelines
+- [ ] Create structure for community interactions/engagement
+    - [x] Hold stakeholders meetings to engage community in our mission
+    - [x] Build a place for CS educators
+    - [x] Build a discussion around #ethicalCS
+    - [ ] Create README.md for developers 
+    - [ ] Create CONTRIBUTING.md for developers
+    - [ ] Create Wiki for entire community
+    - [ ] Community Rules/Guidelines
 
-[ ] Recruit early contributors
-- [x] Curriculum Fellows
-- [x] US-Based CS Ed Community
-- [ ] International CS Ed Community
-- [x] #ethicalCS thought leaders
-- [ ] International #ethicalCS thought leaders
-- [ ] Front and back-end developers
-    - [ ] Identify opportunities to introduce this to the developer community
-    - [ ] Introduce the Blueprint to the developer community
+- [ ] Recruit early contributors
+    - [x] Curriculum Fellows
+    - [x] US-Based CS Ed Community
+    - [ ] International CS Ed Community
+    - [x] #ethicalCS thought leaders
+    - [ ] International #ethicalCS thought leaders
+    - [ ] Front and back-end developers
+        - [ ] Identify opportunities to introduce this to the developer community
+        - [ ] Introduce the Blueprint to the developer community
 
-[ ] Empower Community to Contribute
-- [ ] Leadership roles & short-term projects for contributors
-- [ ] Incentives/benefits for contributing - pay, networking, credential/badge
-- [ ] Provide community leaders with constructive feedback
+- [ ] Empower Community to Contribute
+    - [ ] Leadership roles & short-term projects for contributors
+    - [ ] Incentives/benefits for contributing - pay, networking, credential/badge
+    - [ ] Provide community leaders with constructive feedback
 
-[ ] Deploy Community and Code
-- [ ] Hold contributor community events such as a hackathons around curriculum, #ethicalCS, or contributing to the Blueprint
-- [ ] Publish community guidlines
-- [ ] Promote on social media and email
-- [ ] Promote at professional development sessions
-
-
-
- 
+- [ ] Deploy Community and Code
+    - [ ] Hold contributor community events such as a hackathons around curriculum, #ethicalCS, or contributing to the Blueprint
+    - [ ] Publish community guidelines
+    - [ ] Promote on social media and email
+    - [ ] Promote at professional development sessions
